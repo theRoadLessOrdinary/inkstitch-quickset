@@ -1,6 +1,6 @@
 # Ink/Stitch Quickset
 
-Six one-click Inkscape extensions that set common [Ink/Stitch](https://inkstitch.org) settings on every selected object, without opening Ink/Stitch's Params dialog.
+Eight one-click Inkscape extensions that set common [Ink/Stitch](https://inkstitch.org) settings on every selected object, without opening Ink/Stitch's Params dialog.
 
 | Menu entry | Sets | Extension ID |
 |---|---|---|
@@ -10,13 +10,15 @@ Six one-click Inkscape extensions that set common [Ink/Stitch](https://inkstitch
 | **Ties: Neither** | no lock stitches | `maps_edge.inkstitch_ties_neither` |
 | **Trim After: True** | trim the thread after the object | `maps_edge.inkstitch_trim_after_true` |
 | **Trim After: False** | no trim after the object | `maps_edge.inkstitch_trim_after_false` |
+| **Stop After: True** | the machine stops after the object | `maps_edge.inkstitch_stop_after_true` |
+| **Stop After: False** | no stop after the object | `maps_edge.inkstitch_stop_after_false` |
 | **Satin Column: On** | marks the path as a satin column (Ctrl+Alt+S) | `maps_edge.inkstitch_satin_column` |
 
 Menu: **Extensions > Map's Edge Tools > Embroidery > Stitch Settings**. They are also buttons on the [Map's Edge Tool Panel](https://github.com/theRoadLessOrdinary/maps-edge-panel), where the four Ties entries are labeled "Lock Stitches".
 
 ## Using them
 
-Select the objects, then pick the entry. Each one writes a single Ink/Stitch attribute on each selected object: `inkstitch:ties` (Before = 1, After = 2, Both = 0, Neither = 3) or `inkstitch:trim_after` (True or False). These are the same values Ink/Stitch's own Params dialog writes. If a group or layer is selected, the attribute goes on every shape inside it, including shapes in nested groups, and not on the group itself.
+Select the objects, then pick the entry. Each one writes a single Ink/Stitch attribute on each selected object: `inkstitch:ties` (Before = 1, After = 2, Both = 0, Neither = 3) or `inkstitch:trim_after` or `inkstitch:stop_after` (True or False). These are the same values Ink/Stitch's own Params dialog writes. If a group or layer is selected, the attribute goes on every shape inside it, including shapes in nested groups, and not on the group itself.
 
 None of them has a dialog, so each can be bound to a key in **Edit > Preferences > Interface > Keyboard Shortcuts** (search for its name).
 
